@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>راهنمای تشخیص سایت‌های معتبر | آموزش سواد دیجیتال</title>
+<style>
+:root{--navy:#123b55;--blue:#1c6685;--teal:#2a8b83;--gold:#e5b957;--cream:#f7f5ef;--ink:#20313b;--muted:#60717a;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.95}
+header{background:linear-gradient(125deg,#0d3048,#1b617b);color:white;padding:22px 6% 52px;position:relative;overflow:hidden}
+header:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff25;border-radius:50%;left:-90px;top:-150px;box-shadow:0 0 0 25px #ffffff0b,0 0 0 55px #ffffff08}
+nav{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:12px;font-weight:bold}
+.logo{width:54px;height:54px;border:2px solid var(--gold);border-radius:16px;display:grid;place-items:center;background:#ffffff10}
+.logo svg{width:39px;height:39px}
+nav a{color:#eaf5f8;text-decoration:none;font-size:14px;margin:0 8px}
+nav a:hover{color:var(--gold)}
+.hero{max-width:900px;margin:55px auto 0;text-align:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(27px,4vw,44px);line-height:1.5;margin:0 0 12px}
+.hero p{color:#d7e8ee;font-size:17px;margin:0 auto 25px;max-width:720px}
+.tag{display:inline-block;background:#ffffff17;border:1px solid #ffffff38;border-radius:30px;padding:5px 15px;font-size:13px;color:#ffe4a0}
+.btn{display:inline-block;background:var(--gold);color:#18384a;text-decoration:none;padding:10px 20px;border-radius:10px;font-weight:bold;margin:5px}
+main{max-width:1080px;margin:auto;padding:35px 20px 70px}
+section{scroll-margin-top:20px;margin:28px 0 45px}
+.section-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.num{width:39px;height:39px;border-radius:12px;background:#dcece9;color:#17665f;display:grid;place-items:center;font-weight:bold}
+h2{font-size:25px;color:var(--navy);margin:0}
+.lead{color:var(--muted);margin:4px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.card{background:white;border:1px solid #e6e9e7;border-radius:16px;padding:19px;box-shadow:0 5px 18px #17394a0a}
+.card h3{margin:0 0 7px;color:var(--blue);font-size:17px}
+.card p{margin:0;color:#52636b;font-size:14px}
+.icon{font-size:25px;margin-bottom:6px}
+.note{background:#fff7df;border-right:4px solid var(--gold);padding:14px 17px;border-radius:10px;color:#594b2d;margin:18px 0}
+.danger{background:#fff0ee;border-right:4px solid #d56a5d;padding:14px 17px;border-radius:10px;margin:18px 0}
+.steps{counter-reset:step;display:grid;gap:12px}
+.step{background:#fff;border:1px solid #e6e9e7;border-radius:14px;padding:15px 17px;display:flex;gap:13px;align-items:flex-start}
+.step:before{counter-increment:step;content:counter(step);flex:0 0 31px;height:31px;background:#e4f0ef;color:#17665f;border-radius:50%;display:grid;place-items:center;font-weight:bold}
+.step strong{color:var(--navy)}
+.code{direction:ltr;unicode-bidi:embed;display:inline-block;background:#edf2f4;padding:2px 8px;border-radius:6px;font-family:Arial,sans-serif;color:#174e68}
+.httpsbox{background:#102f45;color:#fff;padding:22px;border-radius:16px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.lock{font-size:42px}
+.httpsbox h3{margin:0;color:#ffe3a0}
+.httpsbox p{margin:4px 0;color:#e0edf1}
+.diagram{background:#f3f7f8;border:1px solid #dce7e9;border-radius:14px;padding:16px;margin-top:14px}
+.browser{background:white;border:1px solid #cad7db;border-radius:10px;overflow:hidden;max-width:680px;margin:auto}
+.browserbar{background:#e8eef0;padding:9px 12px;display:flex;gap:7px;align-items:center}
+.dot{width:8px;height:8px;border-radius:50%;background:#c0cbd0}
+.address{background:white;border:1px solid #d5dfe2;border-radius:20px;padding:3px 13px;direction:ltr;text-align:left;flex:1;font:13px Arial;color:#2d5b70}
+.browserbody{padding:18px;text-align:center}
+.uploadcloud{font-size:42px;color:#4285f4}
+.drivebtn{display:inline-block;background:#1a73e8;color:white;border-radius:6px;padding:7px 15px;font-size:13px;margin:8px}
+.file{display:inline-flex;align-items:center;gap:8px;background:#eef5ff;padding:10px 15px;border-radius:9px;color:#285d9c;font-size:13px}
+.caption{font-size:13px;color:var(--muted);text-align:center;margin-top:9px}
+footer{background:#102f45;color:#d9e8ed;text-align:center;padding:24px 15px;font-size:13px}
+footer strong{color:#ffe3a0}
+a{color:#1b6685}
+@media(max-width:600px){nav{align-items:flex-start}.links{width:100%;display:flex;flex-wrap:wrap}.hero{margin-top:35px}.httpsbox{display:block}.lock{margin-bottom:5px}}
+</style>
+</head>
+<body>
+<header>
+<nav>
+ <div class="brand">
+  <div class="logo" aria-label="نشان آموزشی الهام‌گرفته از کتاب و چراغ دانش">
+   <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+    <path d="M8 17Q21 13 31 22V49Q20 41 8 45Z" stroke="#f1ca70" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M56 17Q43 13 33 22V49Q44 41 56 45Z" stroke="#f1ca70" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M32 13C26 7 31 3 34 2C34 8 40 9 37 16" stroke="#f1ca70" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M32 22V49" stroke="#f1ca70" stroke-width="2"/>
+   </svg>
+  </div>
+  <div>آموزش سواد دیجیتال<br><small style="font-weight:normal;color:#d2e4e9">راهنمای دانشجویی</small></div>
+ </div>
+ <div class="links">
+  <a href="#trust">اعتبار سایت</a><a href="#https">HTTPS</a><a href="#drive">گوگل درایو</a>
+ </div>
+</nav>
+<div class="hero">
+ <span class="tag">پروژه آموزشی دانشجویی</span>
+ <div style="display:inline-block;margin:14px auto 18px;padding:10px 22px;border:1px solid #f1ca70;border-radius:13px;background:#ffffff12;color:#fff;font-size:15px;line-height:2">
+  <strong style="color:#ffe3a0">تکلیف دانشجو: علیرضا فسایی</strong><br>
+  <span>ورودی ۱۴۰۴</span>
+ </div>
+ <h1>چطور به یک سایت اعتماد کنیم؟</h1>
+ <p>با چند بررسی ساده، نشانه‌های سایت‌های معتبر و مشکوک را بشناسیم؛ با مفهوم HTTPS آشنا شویم و یاد بگیریم فایل‌ها را در گوگل درایو بارگذاری کنیم.</p>
+ <a class="btn" href="#trust">شروع آموزش</a>
+</div>
+</header>
+<main>
+<section id="trust">
+ <div class="section-head"><div class="num">۱</div><div><h2>راه‌های تشخیص سایت فیک یا اورجینال</h2><div class="lead">برای بررسی اعتبار یک سایت، فقط به ظاهر زیبا یا تبلیغات آن اعتماد نکنید.</div></div></div>
+ <div class="grid">
+  <article class="card"><div class="icon">🔗</div><h3>۱. آدرس سایت را دقیق بخوانید</h3><p>غلط املایی، حروف اضافه، دامنه‌های عجیب یا نشانی‌های شبیه برندهای معروف می‌توانند نشانه جعل باشند.</p></article>
+  <article class="card"><div class="icon">🔒</div><h3>۲. اتصال امن را بررسی کنید</h3><p>وجود HTTPS یعنی ارتباط رمزگذاری می‌شود؛ اما به‌تنهایی ثابت نمی‌کند صاحب سایت قابل اعتماد است.</p></article>
+  <article class="card"><div class="icon">☎️</div><h3>۳. اطلاعات تماس را ببینید</h3><p>سایت معتبر معمولاً راه ارتباطی روشن، نشانی یا اطلاعات پشتیبانی قابل بررسی دارد.</p></article>
+  <article class="card"><div class="icon">⭐</div><h3>۴. نظر کاربران را جست‌وجو کنید</h3><p>نام سایت را همراه واژه‌هایی مثل «تجربه خرید» یا «شکایت» جست‌وجو کنید و چند منبع را مقایسه کنید.</p></article>
+  <article class="card"><div class="icon">💳</div><h3>۵. روش پرداخت را بررسی کنید</h3><p>درگاه پرداخت باید معتبر و نشانی آن درست باشد. اطلاعات کارت یا رمز را در صفحه‌های ناشناس وارد نکنید.</p></article>
+  <article class="card"><div class="icon">📄</div><h3>۶. قوانین و محتوای سایت</h3><p>قوانین بازگشت وجه، حریم خصوصی و شرایط استفاده را بخوانید. متن‌های ناقص و کپی‌شده هشداردهنده‌اند.</p></article>
+ </div>
+ <div class="danger"><strong>نکته مهم:</strong> هیچ نشانه‌ای به‌تنهایی اصالت سایت را تضمین نمی‌کند. چند نشانه را کنار هم بررسی کنید و در صورت تردید، اطلاعات شخصی یا بانکی وارد نکنید.</div>
+</section>
+<section id="https">
+ <div class="section-head"><div class="num">۲</div><div><h2>HTTPS در ابتدای آدرس سایت چیست؟</h2></div></div>
+ <div class="httpsbox">
+  <div class="lock">🔐</div>
+  <div><h3>HTTPS = ارتباط رمزگذاری‌شده</h3><p>HTTPS کوتاه‌شده عبارت Hypertext Transfer Protocol Secure است. این پروتکل با استفاده از رمزنگاری، ارتباط بین مرورگر شما و وب‌سایت را در برابر شنود و دست‌کاری در مسیر محافظت می‌کند.</p></div>
+ </div>
+ <div class="diagram">
+  <div class="browser">
+   <div class="browserbar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><div class="address">🔒 https://example.com</div></div>
+   <div class="browserbody"><strong style="color:#17665f">اتصال رمزگذاری‌شده</strong><p style="margin:5px 0;color:#5a6c74">اطلاعات در مسیر انتقال، رمزگذاری می‌شوند.</p></div>
+  </div>
+  <div class="caption">نمای ساده‌ای از نشانی یک سایت دارای HTTPS</div>
+ </div>
+ <div class="grid" style="margin-top:16px">
+  <article class="card"><h3>HTTPS چه کمکی می‌کند؟</h3><p>محرمانگی و یکپارچگی داده‌های در حال انتقال را بهتر حفظ می‌کند و گواهی دیجیتال به مرورگر کمک می‌کند هویت دامنه را بررسی کند.</p></article>
+  <article class="card"><h3>HTTPS چه چیزی را تضمین نمی‌کند؟</h3><p>تضمین نمی‌کند سایت صادق، قانونی یا بدون کلاهبرداری باشد. سایت جعلی هم می‌تواند گواهی HTTPS داشته باشد.</p></article>
+ </div>
+ <div class="note"><strong>تفاوت مهم:</strong> HTTPS مثل قفل‌کردن مسیر ارتباط است، نه تأیید قابل اعتماد بودن فروشنده یا محتوای سایت.</div>
+</section>
+<section id="drive">
+ <div class="section-head"><div class="num">۳</div><div><h2>آموزش تصویری آپلود فایل در Google Drive</h2><div class="lead">با این مراحل می‌توانید فایل را از گوشی یا رایانه در فضای ابری گوگل بارگذاری کنید.</div></div></div>
+ <div class="steps">
+  <div class="step"><div><strong>وارد گوگل درایو شوید.</strong><br>به نشانی <a href="https://drive.google.com" target="_blank" rel="noopener">drive.google.com</a> بروید و با حساب گوگل خود وارد شوید.</div></div>
+  <div class="step"><div><strong>گزینه New یا «جدید» را انتخاب کنید.</strong><br>در نسخه رایانه، این گزینه معمولاً در بالای سمت چپ صفحه قرار دارد.</div></div>
+  <div class="step"><div><strong>File upload یا «بارگذاری فایل» را بزنید.</strong><br>اگر چند فایل دارید، می‌توانید گزینه بارگذاری پوشه را هم انتخاب کنید.</div></div>
+  <div class="step"><div><strong>فایل موردنظر را انتخاب کنید.</strong><br>از پنجره بازشده فایل را پیدا کنید و روی Open یا «باز کردن» بزنید.</div></div>
+  <div class="step"><div><strong>صبر کنید تا بارگذاری کامل شود.</strong><br>پس از پایان آپلود، فایل در فهرست گوگل درایو دیده می‌شود.</div></div>
+  <div class="step"><div><strong>در صورت نیاز، فایل را به اشتراک بگذارید.</strong><br>روی فایل کلیک راست کنید، Share یا «اشتراک‌گذاری» را بزنید و دسترسی مناسب را انتخاب کنید.</div></div>
+ </div>
+ <div class="diagram">
+  <div class="browser">
+   <div class="browserbar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><div class="address">drive.google.com</div></div>
+   <div class="browserbody">
+    <div style="text-align:right"><span class="drivebtn">＋ جدید / New</span></div>
+    <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:8px">
+     <div class="file">📄 بارگذاری فایل / File upload</div><div class="file">📁 بارگذاری پوشه / Folder upload</div>
+    </div>
+    <div class="uploadcloud">☁️</div>
+    <div style="font-size:13px;color:#5c6e78">فایل شما پس از انتخاب، در این فضا بارگذاری می‌شود.</div>
+   </div>
+  </div>
+  <div class="caption">تصویر آموزشی شماتیک از منوی بارگذاری در نسخه وب گوگل درایو</div>
+ </div>
+ <div class="note"><strong>نکته امنیتی:</strong> قبل از اشتراک‌گذاری، سطح دسترسی را بررسی کنید. گزینه «هر کسی که پیوند را دارد» ممکن است فایل را برای افراد بیشتری قابل مشاهده کند؛ فقط در صورت نیاز آن را فعال کنید.</div>
+ <h3 style="color:var(--navy);margin-top:25px">روش سریع در گوشی</h3>
+ <div class="grid">
+  <article class="card"><h3>۱. برنامه Drive</h3><p>اپلیکیشن Google Drive را باز کنید و وارد حساب شوید.</p></article>
+  <article class="card"><h3>۲. علامت +</h3><p>روی علامت + بزنید و گزینه Upload یا بارگذاری را انتخاب کنید.</p></article>
+  <article class="card"><h3>۳. انتخاب فایل</h3><p>فایل را از حافظه گوشی انتخاب کنید و تا پایان بارگذاری صبر کنید.</p></article>
+ </div>
+</section>
+<section>
+ <div class="section-head"><div class="num">۴</div><div><h2>جمع‌بندی</h2></div></div>
+ <div class="card"><p>برای تشخیص سایت‌های معتبر باید نشانی، اطلاعات تماس، سابقه و شیوه پرداخت را بررسی کنیم. HTTPS امنیت ارتباط را افزایش می‌دهد، اما به‌تنهایی نشانه معتبر بودن سایت نیست. همچنین گوگل درایو راهی ساده برای ذخیره و اشتراک‌گذاری فایل‌هاست؛ به شرط آنکه تنظیمات دسترسی را با دقت انتخاب کنیم.</p></div>
+</section>
+<section>
+ <div class="section-head"><div class="num">۵</div><div><h2>منابع پیشنهادی</h2></div></div>
+ <div class="card">
+  <ul>
+   <li><a href="https://www.cisa.gov/secure-our-world/recognize-and-report-phishing" target="_blank" rel="noopener">CISA – Recognize and Report Phishing</a></li>
+   <li><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTTPS" target="_blank" rel="noopener">MDN Web Docs – HTTPS</a></li>
+    <li><a href="https://support.google.com/drive/" target="_blank" rel="noopener">Google Drive Help Center</a></li>
+  </ul>
+ </div>
+</section>
+</main>
+<footer><strong>آموزش سواد دیجیتال</strong><br>طراحی آموزشی با الهام از رنگ‌های آبی و طلایی و نماد کتاب و دانش؛ این نشان، لوگوی رسمی دانشگاه فرهنگیان نیست.</footer>
+</body>
+</html>
